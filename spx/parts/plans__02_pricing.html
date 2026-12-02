@@ -31,7 +31,7 @@
           </ul>
         </div>
       </div>
-      <p class="pl-single">숏폼 편집은 단건으로도 진행할 수 있습니다 · <b>편당 15만원</b> (VAT 별도)</p>
+      <p class="pl-single">숏폼 편집은 단건으로도 진행할 수 있습니다 · <b>편당 12만원</b> (VAT 별도)</p>
 
       <!-- 계산기 -->
       <div class="calc2" id="calc">
@@ -43,7 +43,7 @@
           <div class="c2-f" id="cCountWrap"><span class="c2-lab">편수</span><div class="opts" id="cCount"></div></div>
           <div class="c2-f" id="cSingleWrap" hidden><span class="c2-lab">단건 편수</span>
             <div class="stepper"><button type="button" id="sMinus" aria-label="편수 줄이기">−</button><output id="sOut">1편</output><button type="button" id="sPlus" aria-label="편수 늘리기">+</button></div>
-            <p class="hint">편당 15만원 (VAT 별도)</p>
+            <p class="hint">편당 12만원 (VAT 별도)</p>
           </div>
           <div class="c2-f"><span class="c2-lab">AI 카드뉴스</span>
             <label class="tgl"><input type="checkbox" id="cCard"><span></span><b>월 12건 추가</b><small>79만원 · 고정 게시물 3개 포함</small></label>
@@ -79,7 +79,7 @@
             <tr><td>업로드용 캡션</td><td class="y">✓</td><td class="n">—</td><td class="y">✓</td></tr>
             <tr><td>퍼널 설계 · 카드뉴스 제작</td><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
             <tr><td>1일 출장 촬영</td><td class="o">선택</td><td class="o">선택</td><td class="n">—</td></tr>
-            <tr class="pr"><td>가격 (VAT 별도)</td><td>12편 300만원부터</td><td>12편 120만원부터<br><small>단건 편당 15만원</small></td><td>월 12건 79만원</td></tr>
+            <tr class="pr"><td>가격 (VAT 별도)</td><td>12편 240만원부터</td><td>12편 96만원부터<br><small>단건 편당 12만원</small></td><td>월 12건 79만원</td></tr>
           </tbody>
         </table>
       </div>
@@ -104,7 +104,7 @@ SPX.def('plans:plansMain', function(S){
   /* 견적 계산기 (여러 서비스 조합) */
   if(!document.getElementById('cPlan')) return;
   var calc = {plan:'allin', tier:1, single:1, card:false, days:0};
-  var SVC = [['allin','숏폼 올인원','분석·기획·편집·캡션'],['edit','숏폼 편집','12/24/36편'],['single','편집 단건','편당 15만원'],['none','선택 안 함','카드뉴스만']];
+  var SVC = [['allin','숏폼 올인원','분석·기획·편집·캡션'],['edit','숏폼 편집','12/24/36편'],['single','편집 단건','편당 12만원'],['none','선택 안 함','카드뉴스만']];
   function $(id){ return document.getElementById(id); }
   function renderCalc(){
     $('cPlan').innerHTML = SVC.map(function(x){ return '<button type="button" data-p="'+x[0]+'" aria-pressed="'+(calc.plan===x[0])+'">'+x[1]+'<small>'+x[2]+'</small></button>'; }).join('');

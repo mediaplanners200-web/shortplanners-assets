@@ -131,20 +131,20 @@ var SPX_YOUTUBE_URL = 'https://media-planners.co.kr/';
     });
   };
 
-  /* ---------- 가격 데이터 (대표님 전달 2026-11-12: 24편 10%, 36편 20% 할인) ---------- */
+  /* ---------- 가격 데이터 (대표님 전달 2026-11-12: 24편 10%, 36편 20% 할인 / 2026-12-02: 편집 편당 8만·올인원 편당 20만·단건 12만) ---------- */
   var PLANS = S.PLANS = {
     allin:{name:'숏폼 올인원', tiers:[
-      {n:12, list:3000000, price:3000000},
-      {n:24, list:6000000, price:5400000, best:true},
-      {n:36, list:9000000, price:7200000}
+      {n:12, list:2400000, price:2400000},
+      {n:24, list:4800000, price:4320000, best:true},
+      {n:36, list:7200000, price:5760000}
     ], feat:['계정 심층 분석 · 전략 기획안','프로필 세팅 · 하이라이트 커버','킬러 콘텐츠 · 대본 · 레퍼런스','편집 + 업로드용 캡션']},
     edit:{name:'숏폼 편집', tiers:[
-      {n:12, list:1200000, price:1200000},
-      {n:24, list:2400000, price:2160000, best:true},
-      {n:36, list:3600000, price:2880000}
+      {n:12, list:960000, price:960000},
+      {n:24, list:1920000, price:1728000, best:true},
+      {n:36, list:2880000, price:2304000}
     ], feat:['촬영 원본 받아 편집','첫 3초 후킹 구성','자막 · 강조 모션','BGM · 효과음']}
   };
-  S.SHOOT = 600000; S.CARD = 790000; S.SINGLE = 150000;
+  S.SHOOT = 600000; S.CARD = 790000; S.SINGLE = 120000;
   S.priceCards = function(plan){
     return PLANS[plan].tiers.map(function(t){
       var off = S.pct(t);
